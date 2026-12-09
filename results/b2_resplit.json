@@ -1,0 +1,37 @@
+{
+ "baseline": {
+  "accuracy": 0.8693,
+  "macro_f1": 0.739,
+  "misroutes_per_1000": 130.7
+ },
+ "balanced": {
+  "accuracy": 0.8528,
+  "macro_f1": 0.7598,
+  "misroutes_per_1000": 147.2
+ },
+ "grouped_split": {
+  "n_train": 15999,
+  "n_test": 4001,
+  "test_desk_share": {
+   "Credit reporting": 0.6043,
+   "Debt collection": 0.1095,
+   "Cards": 0.09,
+   "Bank and transfers": 0.0985,
+   "Mortgage": 0.0332,
+   "Student loan": 0.0307,
+   "Vehicle loan": 0.019,
+   "Other lending": 0.0147
+  }
+ },
+ "stratified_test_rows_with_opening_in_train": 940,
+ "stratified_winner_on_seen_openings": {
+  "accuracy": 0.9585,
+  "macro_f1": 0.6157,
+  "misroutes_per_1000": 41.5
+ },
+ "stratified_winner_on_unseen_openings": {
+  "accuracy": 0.8225,
+  "macro_f1": 0.7596,
+  "misroutes_per_1000": 177.5
+ }
+}

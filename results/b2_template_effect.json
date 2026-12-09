@@ -1,0 +1,53 @@
+{
+ "templated_rows": 5174,
+ "templated_share": 0.2587,
+ "templated_desk_mix": {
+  "Credit reporting": 0.936,
+  "Debt collection": 0.047,
+  "Cards": 0.008,
+  "Bank and transfers": 0.005,
+  "Vehicle loan": 0.002,
+  "Mortgage": 0.001,
+  "Other lending": 0.001,
+  "Student loan": 0.0
+ },
+ "stratified": {
+  "templated_test_rows": 991,
+  "templated": {
+   "accuracy": 0.9566,
+   "macro_f1": 0.6164,
+   "misroutes_per_1000": 43.4
+  },
+  "organic": {
+   "accuracy": 0.8209,
+   "macro_f1": 0.7604,
+   "misroutes_per_1000": 179.1
+  }
+ },
+ "grouped": {
+  "templated_test_rows": 1034,
+  "templated": {
+   "accuracy": 0.9439,
+   "macro_f1": 0.4055,
+   "misroutes_per_1000": 56.1
+  },
+  "organic": {
+   "accuracy": 0.821,
+   "macro_f1": 0.7623,
+   "misroutes_per_1000": 179.0
+  }
+ },
+ "drift": {
+  "templated_rows": 242,
+  "templated": {
+   "accuracy": 0.9628,
+   "macro_f1": 0.2684,
+   "misroutes_per_1000": 37.2
+  },
+  "organic": {
+   "accuracy": 0.8413,
+   "macro_f1": 0.7587,
+   "misroutes_per_1000": 158.7
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "accuracy": 0.825,
+ "macro_f1": 0.8221,
+ "misroutes_per_1000": 175.0,
+ "unparseable": 0,
+ "answers_not_exactly_a_desk": 0,
+ "calls_this_step": 32,
+ "calls_total": 52,
+ "dry_run": false,
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "learner_id": "10084"
+}

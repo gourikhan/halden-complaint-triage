@@ -1,0 +1,59 @@
+{
+ "runs": [
+  {
+   "run": "c2_baseline",
+   "change_vs_baseline": "baseline",
+   "accuracy": 0.8698,
+   "macro_f1": 0.7382,
+   "misroutes_per_1000": 130.2,
+   "f1_other_lending": 0.351,
+   "f1_vehicle_loan": 0.577
+  },
+  {
+   "run": "b1_balanced_weights",
+   "change_vs_baseline": "{\"class_weight\": \"balanced\"}",
+   "accuracy": 0.8545,
+   "macro_f1": 0.7612,
+   "misroutes_per_1000": 145.5,
+   "f1_other_lending": 0.485,
+   "f1_vehicle_loan": 0.667
+  },
+  {
+   "run": "b1_unigrams_only",
+   "change_vs_baseline": "{\"ngram_max\": 1}",
+   "accuracy": 0.866,
+   "macro_f1": 0.7425,
+   "misroutes_per_1000": 134.0,
+   "f1_other_lending": 0.35,
+   "f1_vehicle_loan": 0.623
+  },
+  {
+   "run": "b1_C_0.5_stronger_reg",
+   "change_vs_baseline": "{\"C\": 0.5}",
+   "accuracy": 0.8377,
+   "macro_f1": 0.6074,
+   "misroutes_per_1000": 162.2,
+   "f1_other_lending": 0.0,
+   "f1_vehicle_loan": 0.233
+  },
+  {
+   "run": "b1_C_20_weaker_reg",
+   "change_vs_baseline": "{\"C\": 20.0}",
+   "accuracy": 0.8732,
+   "macro_f1": 0.7551,
+   "misroutes_per_1000": 126.8,
+   "f1_other_lending": 0.425,
+   "f1_vehicle_loan": 0.627
+  },
+  {
+   "run": "b1_min_df_5",
+   "change_vs_baseline": "{\"min_df\": 5}",
+   "accuracy": 0.8695,
+   "macro_f1": 0.7419,
+   "misroutes_per_1000": 130.5,
+   "f1_other_lending": 0.385,
+   "f1_vehicle_loan": 0.571
+  }
+ ],
+ "winner_by_macro_f1": "b1_balanced_weights"
+}

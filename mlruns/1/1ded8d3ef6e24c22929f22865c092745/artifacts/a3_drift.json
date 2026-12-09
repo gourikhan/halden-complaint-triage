@@ -1,0 +1,126 @@
+{
+ "rows": 2000,
+ "date_range": [
+  "2025-11-01",
+  "2025-12-31"
+ ],
+ "sample_date_range": [
+  "2023-09-01",
+  "2024-03-31"
+ ],
+ "desk_mix": {
+  "Credit reporting": {
+   "sample": 0.6043,
+   "drift": 0.5355,
+   "change_pts": -6.9,
+   "predicted_share_drift": 0.531
+  },
+  "Debt collection": {
+   "sample": 0.1094,
+   "drift": 0.135,
+   "change_pts": 2.6,
+   "predicted_share_drift": 0.1445
+  },
+  "Cards": {
+   "sample": 0.09,
+   "drift": 0.0965,
+   "change_pts": 0.7,
+   "predicted_share_drift": 0.0995
+  },
+  "Bank and transfers": {
+   "sample": 0.0986,
+   "drift": 0.144,
+   "change_pts": 4.5,
+   "predicted_share_drift": 0.153
+  },
+  "Mortgage": {
+   "sample": 0.0332,
+   "drift": 0.027,
+   "change_pts": -0.6,
+   "predicted_share_drift": 0.028
+  },
+  "Student loan": {
+   "sample": 0.0308,
+   "drift": 0.0135,
+   "change_pts": -1.7,
+   "predicted_share_drift": 0.0115
+  },
+  "Vehicle loan": {
+   "sample": 0.0188,
+   "drift": 0.0245,
+   "change_pts": 0.6,
+   "predicted_share_drift": 0.0215
+  },
+  "Other lending": {
+   "sample": 0.0148,
+   "drift": 0.024,
+   "change_pts": 0.9,
+   "predicted_share_drift": 0.011
+  }
+ },
+ "median_len": {
+  "sample": 790,
+  "drift": 965
+ },
+ "p99_len": {
+  "sample": 4826,
+  "drift": 4790
+ },
+ "share_XXXX": {
+  "sample": 0.8495,
+  "drift": 0.819
+ },
+ "share_sharing_first60": {
+  "sample": 0.2587,
+  "drift": 0.121
+ },
+ "majority_desk_accuracy_drift": 0.5355,
+ "scores_heldout_trainsplit_model": {
+  "accuracy": 0.8545,
+  "macro_f1": 0.7612,
+  "misroutes_per_1000": 145.5
+ },
+ "scores_drift_full_model": {
+  "accuracy": 0.856,
+  "macro_f1": 0.7588,
+  "misroutes_per_1000": 144.0
+ },
+ "per_desk_f1": {
+  "Credit reporting": {
+   "heldout": 0.913,
+   "drift": 0.915
+  },
+  "Debt collection": {
+   "heldout": 0.715,
+   "drift": 0.762
+  },
+  "Cards": {
+   "heldout": 0.748,
+   "drift": 0.735
+  },
+  "Bank and transfers": {
+   "heldout": 0.87,
+   "drift": 0.886
+  },
+  "Mortgage": {
+   "heldout": 0.833,
+   "drift": 0.873
+  },
+  "Student loan": {
+   "heldout": 0.859,
+   "drift": 0.76
+  },
+  "Vehicle loan": {
+   "heldout": 0.667,
+   "drift": 0.826
+  },
+  "Other lending": {
+   "heldout": 0.485,
+   "drift": 0.314
+  }
+ },
+ "mean_confidence": {
+  "heldout": 0.774,
+  "drift": 0.784
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "rows": 20000,
+ "desk_share": {
+  "Credit reporting": 0.6043,
+  "Debt collection": 0.1094,
+  "Cards": 0.09,
+  "Bank and transfers": 0.0986,
+  "Mortgage": 0.0332,
+  "Student loan": 0.0308,
+  "Vehicle loan": 0.0188,
+  "Other lending": 0.0148
+ },
+ "majority_desk": "Credit reporting",
+ "majority_desk_accuracy": 0.6043,
+ "narrative_len_median": 790,
+ "narrative_len_p99": 4826,
+ "narrative_len_max": 5999,
+ "share_with_XXXX": 0.8495,
+ "narratives_sharing_first60_with_another": 5174,
+ "same_but_case_insensitive": 5319,
+ "distinct_repeated_openings": 981,
+ "top_repeated_openings": {
+  "In accordance with the Fair Credit Reporting act. The List o": 400,
+  "In accordance with the Fair Credit Reporting Act. The List o": 188,
+  "When I reviewed my credit report, I discovered that some of ": 112,
+  "XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX ": 84,
+  "Im submitting a complaint to you today to inform you I was t": 75
+ },
+ "split": {
+  "method": "stratified by desk",
+  "seed": 42,
+  "test_size": 0.2,
+  "n_train": 16000,
+  "n_test": 4000,
+  "distinct_openings_on_both_sides": 460,
+  "test_rows_whose_opening_is_in_train": 940
+ },
+ "test_desk_share": {
+  "Credit reporting": 0.6042,
+  "Debt collection": 0.1095,
+  "Cards": 0.09,
+  "Bank and transfers": 0.0988,
+  "Mortgage": 0.0332,
+  "Student loan": 0.0308,
+  "Vehicle loan": 0.0188,
+  "Other lending": 0.0148
+ }
+}

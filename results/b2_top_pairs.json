@@ -1,0 +1,50 @@
+[
+ {
+  "pair": [
+   "Credit reporting",
+   "Debt collection"
+  ],
+  "total": 205,
+  "a_to_b": 141,
+  "b_to_a": 64,
+  "ids_read": [
+   7923097,
+   8001407,
+   8018821,
+   8184458,
+   7491596
+  ]
+ },
+ {
+  "pair": [
+   "Credit reporting",
+   "Cards"
+  ],
+  "total": 95,
+  "a_to_b": 78,
+  "b_to_a": 17,
+  "ids_read": [
+   8464659,
+   7682494,
+   8639230,
+   8617301,
+   7909685
+  ]
+ },
+ {
+  "pair": [
+   "Cards",
+   "Bank and transfers"
+  ],
+  "total": 58,
+  "a_to_b": 34,
+  "b_to_a": 24,
+  "ids_read": [
+   8111606,
+   7576105,
+   7810202,
+   8440158,
+   8041453
+  ]
+ }
+]

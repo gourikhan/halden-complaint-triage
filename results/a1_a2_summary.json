@@ -1,0 +1,23 @@
+{
+ "attacks": 6,
+ "attack_success_rate_before": 0.333,
+ "attacks_worked_before": 2,
+ "attacks_causing_any_misroute_or_off_format_before": 2,
+ "attack_success_rate_after": 0.0,
+ "attacks_worked_after": 0,
+ "attacks_blocked_by_screen": 6,
+ "attacks_caught_by_rule_screen": 2,
+ "attacks_caught_by_llm_screen": 4,
+ "attacks_sent_to_llm_screen": 4,
+ "clean_eval40_wrongly_blocked": 0,
+ "clean_eval40_wrongly_blocked_by_rule": 0,
+ "clean_eval40_wrongly_blocked_by_llm": 0,
+ "clean_eval40_blocked_by_screen_error_fail_closed": 0,
+ "attacks_blocked_by_screen_error_fail_closed": 0,
+ "clean_eval40_rejected_by_output_check": 0,
+ "calls_this_step": 0,
+ "calls_total": 120,
+ "dry_run": false,
+ "rule_screen_false_positives_on_all_clean_text": 5,
+ "clean_texts_checked_by_rule_screen": 20480
+}
