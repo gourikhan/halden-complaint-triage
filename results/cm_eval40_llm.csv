@@ -1,9 +1,9 @@
 ,Credit reporting,Debt collection,Cards,Bank and transfers,Mortgage,Student loan,Vehicle loan,Other lending
 Credit reporting,5,0,0,0,0,0,0,0
-Debt collection,0,4,0,0,0,0,0,1
-Cards,0,0,5,0,0,0,0,0
-Bank and transfers,0,0,3,2,0,0,0,0
-Mortgage,1,0,0,0,4,0,0,0
+Debt collection,3,2,0,0,0,0,0,0
+Cards,1,0,4,0,0,0,0,0
+Bank and transfers,0,0,1,4,0,0,0,0
+Mortgage,0,0,0,0,5,0,0,0
 Student loan,0,0,0,0,0,5,0,0
-Vehicle loan,1,0,0,0,0,0,4,0
-Other lending,1,0,0,0,0,0,0,4
+Vehicle loan,0,0,0,0,0,0,5,0
+Other lending,2,1,0,0,0,0,0,2

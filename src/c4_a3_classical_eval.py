@@ -24,7 +24,7 @@ for label, params in [("baseline", BASE_PARAMS), ("winner_balanced", WINNER)]:
     ev[f"classical_{label}_conf"] = proba.max(1).round(3)
     plot_cm(ev["desk"], p_ev, f"{C.RESULTS}/cm_eval40_classical_{label}.png", f"Classical {label} on eval-40")
     with mlflow.start_run(run_name=f"c4_eval40_classical_{label}"):
-        mlflow.set_tags({"router": "classical", "task": "C4", "learner_id": C.LEARNER_ID})
+        mlflow.set_tags({"router": "classical", "task": "C4", "learner_id": C.LEARNER_LABEL})
         mlflow.log_params({**params, "seed": C.SEED, "eval_set": "eval40"})
         mlflow.log_metrics({f"eval40_{k}": v for k, v in s_ev.items()} | {f"heldout_{k}": v for k, v in s_ho.items()})
         mlflow.log_artifact(f"{C.RESULTS}/cm_eval40_classical_{label}.png")

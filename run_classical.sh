@@ -3,8 +3,11 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export MLFLOW_DISABLE_AGENT_HINT=1
-LEARNER_ID=$(python -c "import config; print(config.LEARNER_ID)")
-python -I data/make_eval40.py data/eval_pool.csv "$LEARNER_ID" data/eval40.csv   # C3: personal eval-40
+if [ -n "${HALDEN_LEARNER_ID:-}" ]; then              # C3: personal eval-40, seeded by my learner ID (email)
+  python -I data/make_eval40.py data/eval_pool.csv "$HALDEN_LEARNER_ID" data/eval40.csv
+else
+  echo "HALDEN_LEARNER_ID not set: using the committed data/eval40.csv"
+fi
 python src/c1_audit.py                 # C1 audit + stratified split
 python src/c2_b1_classical.py          # C2 baseline + B1 five one-change runs
 python src/b2_error_analysis.py        # B2 confused pairs + grouped re-split

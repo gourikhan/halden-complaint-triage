@@ -1,41 +1,41 @@
 complaint_id,desk,classical_baseline,classical_baseline_conf,classical_winner_balanced,classical_winner_balanced_conf
-7728653,Bank and transfers,Credit reporting,0.497,Bank and transfers,0.313
-7846437,Mortgage,Bank and transfers,0.271,Bank and transfers,0.294
-7724473,Other lending,Credit reporting,0.281,Other lending,0.406
-8234607,Vehicle loan,Credit reporting,0.301,Vehicle loan,0.419
-7616292,Credit reporting,Credit reporting,0.991,Credit reporting,0.958
-7603179,Credit reporting,Credit reporting,0.963,Credit reporting,0.858
-8091574,Cards,Cards,0.573,Cards,0.601
-8041317,Mortgage,Bank and transfers,0.582,Bank and transfers,0.5
-7647092,Student loan,Student loan,0.427,Student loan,0.72
-8339473,Mortgage,Mortgage,0.908,Mortgage,0.975
-8128153,Credit reporting,Credit reporting,0.879,Credit reporting,0.596
-7788975,Cards,Cards,0.59,Cards,0.524
-7806942,Vehicle loan,Credit reporting,0.974,Credit reporting,0.837
-8312466,Other lending,Other lending,0.293,Other lending,0.567
-8285868,Mortgage,Mortgage,0.353,Mortgage,0.529
-8049148,Debt collection,Debt collection,0.641,Debt collection,0.715
-7909115,Student loan,Student loan,0.894,Student loan,0.978
-8394420,Debt collection,Bank and transfers,0.406,Bank and transfers,0.427
-8104264,Credit reporting,Credit reporting,0.898,Credit reporting,0.681
-7973123,Student loan,Student loan,0.6,Student loan,0.861
-7748176,Student loan,Student loan,0.87,Student loan,0.965
+7959928,Debt collection,Credit reporting,0.939,Credit reporting,0.696
 8209824,Vehicle loan,Bank and transfers,0.669,Bank and transfers,0.639
-8639147,Bank and transfers,Cards,0.511,Cards,0.645
-8513161,Credit reporting,Credit reporting,0.997,Credit reporting,0.987
-8295143,Cards,Cards,0.766,Cards,0.828
-8207147,Bank and transfers,Bank and transfers,0.977,Bank and transfers,0.982
-7553628,Other lending,Credit reporting,0.403,Bank and transfers,0.381
-7800173,Bank and transfers,Bank and transfers,0.926,Bank and transfers,0.938
-8463272,Debt collection,Debt collection,0.979,Debt collection,0.985
-8315063,Vehicle loan,Credit reporting,0.385,Vehicle loan,0.308
-7678241,Other lending,Other lending,0.317,Other lending,0.607
-8084911,Debt collection,Debt collection,0.618,Debt collection,0.622
-7613941,Bank and transfers,Bank and transfers,0.575,Bank and transfers,0.559
-8197368,Debt collection,Debt collection,0.328,Debt collection,0.299
-8321562,Cards,Cards,0.887,Cards,0.933
-8171461,Mortgage,Bank and transfers,0.208,Student loan,0.242
-7563026,Cards,Cards,0.981,Cards,0.987
-8182867,Other lending,Credit reporting,0.712,Credit reporting,0.389
-8332259,Student loan,Student loan,0.985,Student loan,0.998
-8418942,Vehicle loan,Vehicle loan,0.526,Vehicle loan,0.869
+8490538,Debt collection,Credit reporting,0.89,Credit reporting,0.686
+8378273,Credit reporting,Credit reporting,0.548,Debt collection,0.807
+8588933,Debt collection,Debt collection,0.493,Debt collection,0.629
+7569623,Cards,Cards,0.694,Cards,0.722
+7932057,Student loan,Student loan,0.977,Student loan,0.997
+8067742,Credit reporting,Credit reporting,0.62,Credit reporting,0.318
+8081166,Bank and transfers,Bank and transfers,0.936,Bank and transfers,0.947
+7885652,Credit reporting,Credit reporting,0.982,Credit reporting,0.914
+7948996,Mortgage,Mortgage,0.797,Mortgage,0.937
+7984462,Other lending,Cards,0.663,Cards,0.741
+7616292,Credit reporting,Credit reporting,0.991,Credit reporting,0.958
+7974890,Student loan,Student loan,0.897,Student loan,0.979
+7706442,Cards,Bank and transfers,0.476,Bank and transfers,0.477
+8259579,Vehicle loan,Mortgage,0.303,Vehicle loan,0.45
+8621684,Vehicle loan,Credit reporting,0.217,Vehicle loan,0.356
+8269123,Debt collection,Debt collection,0.658,Debt collection,0.698
+8468993,Bank and transfers,Bank and transfers,0.57,Bank and transfers,0.662
+8499592,Bank and transfers,Bank and transfers,0.572,Bank and transfers,0.621
+7851142,Other lending,Credit reporting,0.463,Debt collection,0.319
+7851687,Cards,Cards,0.781,Cards,0.876
+8091574,Cards,Cards,0.573,Cards,0.601
+8545747,Credit reporting,Credit reporting,0.782,Cards,0.471
+7910999,Mortgage,Mortgage,0.575,Mortgage,0.812
+7486842,Mortgage,Mortgage,0.87,Mortgage,0.954
+8119517,Other lending,Debt collection,0.253,Other lending,0.232
+8526360,Student loan,Student loan,0.733,Student loan,0.885
+8662156,Vehicle loan,Credit reporting,0.31,Vehicle loan,0.563
+8162088,Mortgage,Mortgage,0.561,Mortgage,0.771
+7811325,Mortgage,Mortgage,0.47,Mortgage,0.739
+8624933,Vehicle loan,Vehicle loan,0.323,Vehicle loan,0.652
+7506500,Bank and transfers,Bank and transfers,0.929,Bank and transfers,0.937
+7647547,Bank and transfers,Cards,0.431,Cards,0.455
+8469734,Other lending,Cards,0.291,Cards,0.291
+8540992,Cards,Cards,0.909,Cards,0.981
+8096069,Student loan,Student loan,0.792,Student loan,0.935
+7571069,Student loan,Student loan,0.986,Student loan,0.998
+8531467,Debt collection,Debt collection,0.538,Debt collection,0.567
+8452967,Other lending,Credit reporting,0.241,Cards,0.229

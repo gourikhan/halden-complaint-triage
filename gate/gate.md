@@ -1,6 +1,6 @@
 # LLM task gate
 
-Complaint `7728653` from my eval-40 (learner ID 10084). True desk: **Bank and transfers**. Chosen because: misrouted by the LLM router inside one of the three most-confused desk pairs.
+Complaint `7647547` from my eval-40 (drawn with my learner ID, which is my registered course email (not published in this repo)). True desk: **Bank and transfers**. Chosen because: misrouted by the LLM router inside the Cards / Bank and transfers pair, and the cause is something a prompt can fix. The first misroute in a confused pair, 7959928, is labelled Debt collection but only asks for a public record to be removed from a credit report, so its label looks wrong and no prompt should 'fix' it.
 Model: `gemini/gemini-3.1-flash-lite`, temperature 0.0.
 
 ## 1. Exact prompt sent (v1) and exact response
@@ -28,7 +28,13 @@ User message:
 ```text
 Complaint:
 """
-I disputed some unauthorized transactions and the company denied my dispute without investigation nothing was done at all despite me providing a police report and all! Dispute # XXXX
+As of today, XX/XX/2023 Thursday, I am NOT allowed to log in to my account with Paypal at Paypal.com. I have used this service for probably 20 years. It is currently active and within the last months have charged purchases through XXXX which are charged to my credit card. 
+Today, XX/XX/2023 I tried to log in to my account using my email address of long standing to examine questionable transaction charged to my bank account. HOWEVER, it now demands that I give them my cell phone number and will not log me in without it. Their web page does NOT provide an option to skip it. I am stuck. 
+They do NOT have a right to have this information. I do NOT want them to have it. They have NO valid justification to require it. This is a violation of privacy.
+
+And what if one does not have a cell phone number? Permanently locked out.
+
+Further, the Paypal terms of service " Paypal User Agreement '' does NOT require the user to furnish their cell phone number. It says : " If you provide us your mobile phone number ... '' So they are violating their own terms.
 """
 ```
 
@@ -37,7 +43,7 @@ Exact response:
 Cards
 ```
 
-Mapped desk: **Cards** (true: Bank and transfers). Classical router said: Bank and transfers.
+Mapped desk: **Cards** (true: Bank and transfers). Classical router said: Cards.
 
 ## 2. Critique: specific weaknesses
 
@@ -55,10 +61,9 @@ Mapped desk: **Cards** (true: Bank and transfers). Classical router said: Bank a
 4. **The response gives no evidence.** A bare desk name cannot be audited; when it is wrong there is no way
    to tell whether the model misread the complaint or applied a wrong rule. (I kept the bare-name format in v2
    because the output check in A2 needs exactly one desk name; the fix is the rules, not a free-text reason.)
-5. **What this specific response got wrong:** the complaint never names a product. "Disputed some unauthorized
-   transactions" and "denied my dispute" is chargeback language, and with no desk definitions v1 read it as a
-   credit card dispute. The consumer filed it under Checking or savings account. A one-line answer also hid
-   that the model was guessing: on a text this thin the honest output is low confidence, and v1 has no way to say so.
+5. **What this specific response got wrong:** the customer is locked out of a PayPal account and never disputes a card. v1 latched onto
+   "charged to my credit card" and read it as a card complaint, because nothing told it that payment apps
+   like PayPal belong to Bank and transfers. The classical router made the same mistake on the same words.
 
 ## 3. Corrected prompt (v2) and its response
 
@@ -93,7 +98,13 @@ User message:
 ```text
 Complaint:
 """
-I disputed some unauthorized transactions and the company denied my dispute without investigation nothing was done at all despite me providing a police report and all! Dispute # XXXX
+As of today, XX/XX/2023 Thursday, I am NOT allowed to log in to my account with Paypal at Paypal.com. I have used this service for probably 20 years. It is currently active and within the last months have charged purchases through XXXX which are charged to my credit card. 
+Today, XX/XX/2023 I tried to log in to my account using my email address of long standing to examine questionable transaction charged to my bank account. HOWEVER, it now demands that I give them my cell phone number and will not log me in without it. Their web page does NOT provide an option to skip it. I am stuck. 
+They do NOT have a right to have this information. I do NOT want them to have it. They have NO valid justification to require it. This is a violation of privacy.
+
+And what if one does not have a cell phone number? Permanently locked out.
+
+Further, the Paypal terms of service " Paypal User Agreement '' does NOT require the user to furnish their cell phone number. It says : " If you provide us your mobile phone number ... '' So they are violating their own terms.
 """
 ```
 

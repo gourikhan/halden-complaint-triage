@@ -2,7 +2,7 @@
  "baseline": {
   "eval40": {
    "accuracy": 0.675,
-   "macro_f1": 0.6655,
+   "macro_f1": 0.616,
    "misroutes_per_1000": 325.0
   },
   "heldout": {
@@ -13,9 +13,9 @@
  },
  "winner_balanced": {
   "eval40": {
-   "accuracy": 0.775,
-   "macro_f1": 0.7729,
-   "misroutes_per_1000": 225.0
+   "accuracy": 0.725,
+   "macro_f1": 0.7151,
+   "misroutes_per_1000": 275.0
   },
   "heldout": {
    "accuracy": 0.8545,

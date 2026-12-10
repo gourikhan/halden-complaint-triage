@@ -1,8 +1,0 @@
-threshold,llm_calls_on_eval40,accuracy,macro_f1,misroutes_per_1000,llm_acc_on_its_share,classical_acc_on_same_share,heldout_llm_calls_per_1000,heldout_classical_acc_when_sure,heldout_classical_acc_when_unsure,label
-0.0,0,0.775,0.7729,225.0,,,,,,classical only
-0.5,10,0.8,0.7989,200.0,0.6,0.5,140.0,0.9061,0.5391,LLM when conf < 0.5
-0.6,16,0.8,0.7958,200.0,0.688,0.625,220.0,0.9269,0.5973,LLM when conf < 0.6
-0.7,22,0.825,0.8221,175.0,0.727,0.636,312.0,0.9487,0.6469,LLM when conf < 0.7
-0.8,24,0.825,0.8221,175.0,0.75,0.667,428.0,0.9646,0.7077,LLM when conf < 0.8
-0.9,29,0.825,0.8221,175.0,0.759,0.69,606.0,0.9752,0.7761,LLM when conf < 0.9
-1.01,40,0.825,0.8221,175.0,0.825,0.775,,,,LLM only

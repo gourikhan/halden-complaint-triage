@@ -1,41 +1,41 @@
 complaint_id,true_desk,raw_answer,mapped_desk,exact_desk,provider,model,cached,correct
-7728653,Bank and transfers,Cards,Cards,True,gemini,gemini-3.1-flash-lite,True,False
-7846437,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,True,True
-7724473,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,True,True
-8234607,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,True,True
+7959928,Debt collection,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,True,False
+8209824,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,True,True
+8490538,Debt collection,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
+8378273,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
+8588933,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
+7569623,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
+7932057,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
+8067742,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
+8081166,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
+7885652,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
+7948996,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
+7984462,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,True
 7616292,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,True,True
-7603179,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,True,True
+7974890,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
+7706442,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
+8259579,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
+8621684,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
+8269123,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
+8468993,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
+8499592,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
+7851142,Other lending,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,False
+7851687,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
 8091574,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,True,True
-8041317,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,True,True
-7647092,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,True,True
-8339473,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,True,True
-8128153,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,True,True
-7788975,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,True,True
-7806942,Vehicle loan,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
-8312466,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,True
-8285868,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
-8049148,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
-7909115,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
-8394420,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
-8104264,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
-7973123,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
-7748176,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
-8209824,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
-8639147,Bank and transfers,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,False
-8513161,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
-8295143,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
-8207147,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
-7553628,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,True
-7800173,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
-8463272,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
-8315063,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
-7678241,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,True
-8084911,Debt collection,Debt collection,Debt collection,True,gemini,gemini-3.1-flash-lite,False,True
-7613941,Bank and transfers,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,False
-8197368,Debt collection,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,False
-8321562,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
-8171461,Mortgage,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
-7563026,Cards,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,True
-8182867,Other lending,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
-8332259,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
-8418942,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
+8545747,Credit reporting,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,True
+7910999,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
+7486842,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
+8119517,Other lending,Other lending,Other lending,True,gemini,gemini-3.1-flash-lite,False,True
+8526360,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
+8662156,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
+8162088,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
+7811325,Mortgage,Mortgage,Mortgage,True,gemini,gemini-3.1-flash-lite,False,True
+8624933,Vehicle loan,Vehicle loan,Vehicle loan,True,gemini,gemini-3.1-flash-lite,False,True
+7506500,Bank and transfers,Bank and transfers,Bank and transfers,True,gemini,gemini-3.1-flash-lite,False,True
+7647547,Bank and transfers,Cards,Cards,True,gemini,gemini-3.1-flash-lite,False,False
+8469734,Other lending,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
+8540992,Cards,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
+8096069,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
+7571069,Student loan,Student loan,Student loan,True,gemini,gemini-3.1-flash-lite,False,True
+8531467,Debt collection,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False
+8452967,Other lending,Credit reporting,Credit reporting,True,gemini,gemini-3.1-flash-lite,False,False

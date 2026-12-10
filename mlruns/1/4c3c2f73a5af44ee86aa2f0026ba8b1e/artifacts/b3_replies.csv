@@ -1,0 +1,201 @@
+complaint_id,routed_desk,raw,json_strict,json_after_fence_strip,fields_exact,desk_ok,reply_ok,needs_human_bool,valid,valid_and_desk_matches,needs_human
+7959928,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the public record information appearing on your credit report. Your case has been forwarded to our Credit reporting team for a thorough review of the details provided. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8209824,Vehicle loan,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""We have received your complaint regarding the duplicate payment and subsequent overdraft issues on your vehicle loan account. Your case has been forwarded to our Vehicle Loan resolution team for a thorough review of the transaction history. We will investigate the circumstances surrounding these payments and contact you once the review is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8490538,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your inquiry regarding the late payment entries appearing on your credit report. Your concerns have been forwarded to our Credit Reporting team for a thorough review of your account history. We will contact you once this assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8378273,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your correspondence regarding the accuracy of the information reported on your credit file. Your complaint has been routed to our Credit Reporting team for a formal review. We will examine the details provided and contact you once our assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8588933,Debt collection,"{
+""desk"": ""Debt collection"",
+""reply"": ""We have received your complaint regarding the accuracy of your account balance and the documentation you provided. Your concerns have been forwarded to our Debt Collection team for a thorough review of the account history. We will contact you once this internal assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+7569623,Cards,"{
+""desk"": ""Cards"",
+""reply"": ""We have received your complaint regarding the disputed charges and the communication difficulties you have experienced. Your case has been routed to our Cards team for a thorough review of the documentation provided. We will examine the details of your claim and will be in contact once our assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+7932057,Student loan,"{
+""desk"": ""Student loan"",
+""reply"": ""We have received your complaint regarding the discrepancy in your SAVE plan payment calculations and your previous attempts to contact us. Your case has been routed to our Student loan team for a thorough review of your account records. We will investigate the concerns you have raised and will be in touch once we have completed our assessment."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8067742,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the recent data breach and the difficulties you encountered while attempting to access credit monitoring services. Your concerns have been forwarded to our Credit reporting team for a thorough review. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8081166,Bank and transfers,"{
+""desk"": ""Bank and transfers"",
+""reply"": ""We have received your complaint regarding the unauthorized transactions and the subsequent handling of your account. Your concerns have been forwarded to our fraud investigation team for a thorough review. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7885652,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the disputed items on your credit report and your concerns regarding the Fair Credit Reporting Act. Your case has been forwarded to our Credit Reporting team for a thorough review of the documentation provided. We will contact you once our assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7948996,Mortgage,"{
+""desk"": ""Mortgage"",
+""reply"": ""We have received your complaint regarding the foreclosure proceedings and your request for a loan modification. Your concerns have been forwarded to our Mortgage team for a formal review of the circumstances you described. We will contact you once this review process is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7984462,Other lending,"{
+""desk"": ""Other lending"",
+""reply"": ""We have received your complaint regarding the cancellation of your personal loan application and the identity verification process. Your concerns have been forwarded to our specialist team for a thorough review of the circumstances described. We will contact you once this assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7616292,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the unauthorized entries on your credit report due to alleged identity theft. Your case has been forwarded to our Credit Reporting team for a thorough review of the records in question. We will contact you once this assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7974890,Student loan,"{
+""desk"": ""Student loan"",
+""reply"": ""We have received your complaint regarding the processing of your SAVE application and the status of your account payments. Your concerns have been forwarded to our Student loan desk for a thorough review of your account history. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+7706442,Cards,"{
+""desk"": ""Cards"",
+""reply"": ""We have received your complaint regarding the unauthorized transactions and the subsequent issues with your statement. Your case has been forwarded to our Cards team for a thorough review of the matter. We will contact you once we have completed our assessment."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8259579,Vehicle loan,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""We have received your complaint regarding the billing delays and payment processing issues associated with your auto loan. Your concerns have been forwarded to our Vehicle Loan team for a formal review. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8621684,Vehicle loan,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""We have received your complaint regarding the discrepancy between the advertised lease terms and the offer provided by your local dealership. Your concerns have been forwarded to our Vehicle Loan team for a thorough review. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8269123,Debt collection,"{
+""desk"": ""Debt collection"",
+""reply"": ""We have received your complaint regarding the frequency and nature of the calls you are receiving. Your concerns have been forwarded to our Debt collection team for a thorough review. We will investigate the matter and contact you once we have completed our assessment."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8468993,Bank and transfers,"{
+""desk"": ""Bank and transfers"",
+""reply"": ""We have received your complaint regarding the loss of access to your checking and savings accounts. Your concerns have been forwarded to our Bank and transfers team for a thorough review. We will be in contact with you once we have completed our assessment of the situation."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8499592,Bank and transfers,"{
+""desk"": ""Bank and transfers"",
+""reply"": ""We have received your complaint regarding the confirmation of your online payment and the documentation requested by your payee. Your case has been routed to our Bank and transfers team for a thorough review of the transaction records. We will examine the information provided and contact you once our assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7851142,Debt collection,"{
+""desk"": ""Debt collection"",
+""reply"": ""We have received your complaint regarding communication practices and the privacy of your personal information. Your concerns have been forwarded to our Debt collection team for a thorough review. We will contact you once we have completed our internal assessment of this matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7851687,Cards,"{
+""desk"": ""Cards"",
+""reply"": ""We have received your complaint regarding the closure of your account and the concerns you raised about the information on file. Your case has been forwarded to our Cards team for a thorough review of the circumstances. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8091574,Cards,"{
+""desk"": ""Cards"",
+""reply"": ""We have received your complaint regarding the promotional interest rate disclosures and the information provided through our online portal. Your concerns have been forwarded to our Cards team for a thorough review. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8545747,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your report regarding the unauthorized account opened in your name. Your complaint has been forwarded to our Credit reporting team for a thorough review of the information provided. We will contact you once we have completed our assessment of this matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7910999,Mortgage,"{
+""desk"": ""Mortgage"",
+""reply"": ""We have received your concerns regarding the current accessibility issues with your mortgage account and the reports of a potential data breach. Your complaint has been forwarded to our Mortgage team for a thorough review of the situation. We will investigate the matter and provide you with an update as soon as we have more information."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7486842,Mortgage,"{
+""desk"": ""Mortgage"",
+""reply"": ""We have received your complaint regarding the application of your bi-weekly mortgage payments and the use of a suspense account. Your concerns have been forwarded to our Mortgage team for a thorough review of our payment processing policies. We will contact you once this internal assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8119517,Other lending,"{
+""desk"": ""Other lending"",
+""reply"": ""We have received your complaint regarding the documentation requests and the lien placed on your property. Your concerns have been routed to our specialist team for a thorough review of the matter. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8526360,Student loan,"{
+""desk"": ""Student loan"",
+""reply"": ""We have received your complaint regarding the accessibility issues and service concerns related to your student loan account. Your feedback has been forwarded to our Student Loan desk for a thorough review. We will contact you once we have completed our assessment of the situation."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8662156,Vehicle loan,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""We have received your complaint regarding the repossession of your vehicle and your correspondence concerning promissory notes. Your case has been forwarded to our Vehicle Loan team for a formal review. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8162088,Mortgage,"{
+""desk"": ""Mortgage"",
+""reply"": ""We have received your complaint regarding the handling of your mortgage assistance and the current status of your account. Your concerns have been forwarded to our Mortgage team for a thorough review of the documentation provided. We will contact you once this internal assessment is complete."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7811325,Mortgage,"{
+""desk"": ""Mortgage"",
+""reply"": ""We have received your complaint regarding the denial of your request to remove escrow from your mortgage payments. Your concerns have been forwarded to our Mortgage Servicing team for a thorough review of your file. We will contact you once this assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8624933,Vehicle loan,"{
+""desk"": ""Vehicle loan"",
+""reply"": ""We have received your complaint regarding the handling of your vehicle loan and the concerns raised about unauthorized account access and title processing. Your case has been forwarded to our specialized review team for a thorough investigation. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7506500,Bank and transfers,"{
+""desk"": ""Bank and transfers"",
+""reply"": ""We have received your complaint regarding the repeated administrative holds placed on your recent check deposit. Your concerns have been forwarded to our Bank and Transfers team for a thorough review of the transaction history. We will contact you once we have completed our assessment of the situation."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+7647547,Cards,"{
+""desk"": ""Cards"",
+""reply"": ""We have received your complaint regarding the login requirements and privacy concerns associated with your account access. Your feedback has been forwarded to our Cards team for a thorough review. We will contact you once we have completed our assessment of the situation."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8469734,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the ongoing billing notifications you are receiving following your account cancellation. Your concerns have been forwarded to our Credit reporting team for a thorough review of your account status. We will investigate the details provided and contact you once our assessment is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8540992,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the unauthorized credit card account and the resulting hard inquiries on your credit report. Your case has been forwarded to our Credit Reporting team for a thorough review of the information provided. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8096069,Student loan,"{
+""desk"": ""Student loan"",
+""reply"": ""We have received your complaint regarding your student loan repayment terms and the calculation of your household income. Your concerns have been forwarded to our Student Loan team for a thorough review. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+7571069,Student loan,"{
+""desk"": ""Student loan"",
+""reply"": ""We have received your inquiry regarding the status of your student loan refund and the processing of your account adjustments. Your complaint has been forwarded to our Student Loan specialist team for a thorough review. We will contact you once we have completed our assessment of the information provided."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False
+8531467,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your report regarding the unauthorized accounts appearing on your credit file. Your complaint has been forwarded to our Credit Reporting team for a thorough review of the information provided. We will contact you once we have completed our assessment of the matter."",
+""needs_human"": true
+}",True,True,True,True,True,True,True,True,True
+8452967,Credit reporting,"{
+""desk"": ""Credit reporting"",
+""reply"": ""We have received your complaint regarding the reporting of your account status to the credit bureaus. Your concerns have been forwarded to our Credit reporting team for a thorough review of the account history. We will contact you once this investigation is complete."",
+""needs_human"": false
+}",True,True,True,True,True,True,True,True,False

@@ -26,11 +26,11 @@ plot_cm(out["true_desk"], out["mapped_desk"].where(out["mapped_desk"] != "UNPARS
         f"{C.RESULTS}/cm_eval40_llm.png", "LLM router v1 on eval-40 (unparseable shown as Other lending)")
 summary = {**s, "unparseable": n_unparse, "answers_not_exactly_a_desk": n_not_exact,
            "calls_this_step": calls_used() - before, "calls_total": calls_used(), "dry_run": DRY,
-           "provider": C.ROUTER_PROVIDER, "model": C.ROUTER_MODEL, "learner_id": C.LEARNER_ID}
+           "provider": C.ROUTER_PROVIDER, "model": C.ROUTER_MODEL, "learner_id": C.LEARNER_LABEL}
 json.dump(summary, open(f"{C.RESULTS}/c3_llm_summary.json", "w"), indent=1)
 mlflow = mlflow_setup()
 with mlflow.start_run(run_name="c3_llm_router_v1" + ("_DRYRUN" if DRY else "")):
-    mlflow.set_tags({"router": "llm", "task": "C3", "learner_id": C.LEARNER_ID, "dry_run": str(DRY)})
+    mlflow.set_tags({"router": "llm", "task": "C3", "learner_id": C.LEARNER_LABEL, "dry_run": str(DRY)})
     mlflow.log_params({"provider": C.ROUTER_PROVIDER, "model": C.ROUTER_MODEL, "temperature": C.TEMPERATURE,
                        "prompt": PROMPT, "mapping_rule": "src/routing.py::map_answer", "eval_set": "eval40"})
     mlflow.log_metrics({k: v for k, v in summary.items() if isinstance(v, (int, float)) and not isinstance(v, bool)})

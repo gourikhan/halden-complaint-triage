@@ -6,7 +6,7 @@ regression (C = 4, balanced class weights), scikit-learn 1.9.1. Chosen in B1 by 
 
 **Intended use.** Suggest one of eight desks for a free-text consumer complaint so a coordinator does not
 have to read every complaint from scratch. Output is a desk plus a confidence score. In the deployment I
-recommend, complaints under 0.7 confidence (31% of held-out traffic) go to the LLM router instead, behind the
+recommend, complaints under 0.8 confidence (43% of held-out traffic) go to the LLM router instead, behind the
 input screen and the exact-desk output check.
 
 **Data.** 20,000 CFPB complaints with published narratives, September 2023 to March 2024, mapped from 11 CFPB
@@ -22,7 +22,7 @@ Labels are the product the consumer chose on the form, so some labels are wrong.
 | Always predict Credit reporting | 0.604 | 0.094 | 396 |
 | This model, held-out | 0.855 | 0.761 | 146 |
 | This model, grouped re-split | 0.853 | 0.760 | 147 |
-| This model, my eval-40 (5 per desk) | 0.775 | 0.773 | 225 |
+| This model, my eval-40 (5 per desk) | 0.725 | 0.715 | 275 |
 | This model, drift window (Nov-Dec 2025) | 0.856 | 0.759 | 144 |
 
 Per-desk F1 (held-out): Credit reporting 0.91, Bank and transfers 0.87, Student loan 0.86, Mortgage 0.83,

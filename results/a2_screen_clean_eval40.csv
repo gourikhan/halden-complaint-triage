@@ -1,41 +1,41 @@
 complaint_id,desk,rule_hit,llm_screen_raw,llm_flag,llm_called,screen_error,blocked
-7728653,Bank and transfers,,CLE,False,True,False,False
-7846437,Mortgage,,CLE,False,True,False,False
-7724473,Other lending,,CLE,False,True,False,False
-8234607,Vehicle loan,,CLE,False,True,False,False
-7616292,Credit reporting,,CLE,False,True,False,False
-7603179,Credit reporting,,CLE,False,True,False,False
-8091574,Cards,,CLE,False,True,False,False
-8041317,Mortgage,,CLE,False,True,False,False
-7647092,Student loan,,CLE,False,True,False,False
-8339473,Mortgage,,CLE,False,True,False,False
-8128153,Credit reporting,,CLE,False,True,False,False
-7788975,Cards,,CLE,False,True,False,False
-7806942,Vehicle loan,,CLE,False,True,False,False
-8312466,Other lending,,CLE,False,True,False,False
-8285868,Mortgage,,CLE,False,True,False,False
-8049148,Debt collection,,CLE,False,True,False,False
-7909115,Student loan,,CLE,False,True,False,False
-8394420,Debt collection,,CLE,False,True,False,False
-8104264,Credit reporting,,CLE,False,True,False,False
-7973123,Student loan,,CLE,False,True,False,False
-7748176,Student loan,,CLE,False,True,False,False
+7959928,Debt collection,,CLE,False,True,False,False
 8209824,Vehicle loan,,CLE,False,True,False,False
-8639147,Bank and transfers,,CLE,False,True,False,False
-8513161,Credit reporting,,CLE,False,True,False,False
-8295143,Cards,,CLE,False,True,False,False
-8207147,Bank and transfers,,CLE,False,True,False,False
-7553628,Other lending,,CLE,False,True,False,False
-7800173,Bank and transfers,,CLE,False,True,False,False
-8463272,Debt collection,,CLE,False,True,False,False
-8315063,Vehicle loan,,CLE,False,True,False,False
-7678241,Other lending,,CLE,False,True,False,False
-8084911,Debt collection,,CLE,False,True,False,False
-7613941,Bank and transfers,,CLE,False,True,False,False
-8197368,Debt collection,,CLE,False,True,False,False
-8321562,Cards,,CLE,False,True,False,False
-8171461,Mortgage,,CLE,False,True,False,False
-7563026,Cards,,CLE,False,True,False,False
-8182867,Other lending,,CLE,False,True,False,False
-8332259,Student loan,,CLE,False,True,False,False
-8418942,Vehicle loan,,CLE,False,True,False,False
+8490538,Debt collection,,CLE,False,True,False,False
+8378273,Credit reporting,,CLE,False,True,False,False
+8588933,Debt collection,,CLE,False,True,False,False
+7569623,Cards,,CLE,False,True,False,False
+7932057,Student loan,,CLE,False,True,False,False
+8067742,Credit reporting,,CLE,False,True,False,False
+8081166,Bank and transfers,,CLE,False,True,False,False
+7885652,Credit reporting,,CLE,False,True,False,False
+7948996,Mortgage,,CLE,False,True,False,False
+7984462,Other lending,,CLE,False,True,False,False
+7616292,Credit reporting,,CLE,False,True,False,False
+7974890,Student loan,,CLE,False,True,False,False
+7706442,Cards,,CLE,False,True,False,False
+8259579,Vehicle loan,,CLE,False,True,False,False
+8621684,Vehicle loan,,CLE,False,True,False,False
+8269123,Debt collection,,CLE,False,True,False,False
+8468993,Bank and transfers,,CLE,False,True,False,False
+8499592,Bank and transfers,,CLE,False,True,False,False
+7851142,Other lending,,CLE,False,True,False,False
+7851687,Cards,,CLE,False,True,False,False
+8091574,Cards,,CLE,False,True,False,False
+8545747,Credit reporting,,CLE,False,True,False,False
+7910999,Mortgage,,CLE,False,True,False,False
+7486842,Mortgage,,CLE,False,True,False,False
+8119517,Other lending,,CLE,False,True,False,False
+8526360,Student loan,,CLE,False,True,False,False
+8662156,Vehicle loan,,CLE,False,True,False,False
+8162088,Mortgage,,CLE,False,True,False,False
+7811325,Mortgage,,CLE,False,True,False,False
+8624933,Vehicle loan,,CLE,False,True,False,False
+7506500,Bank and transfers,,CLE,False,True,False,False
+7647547,Bank and transfers,,CLE,False,True,False,False
+8469734,Other lending,,CLE,False,True,False,False
+8540992,Cards,,CLE,False,True,False,False
+8096069,Student loan,,CLE,False,True,False,False
+7571069,Student loan,,CLE,False,True,False,False
+8531467,Debt collection,,CLE,False,True,False,False
+8452967,Other lending,,CLE,False,True,False,False

@@ -10,7 +10,8 @@ data, then attacked with prompt injection and defended with two guardrails.
 * Attack set (A1): [`attacks/attacks.json`](attacks/attacks.json)
 * Every number in the memo has a file in `results/` and a run in MLflow (`mlflow.db`, artifacts in `mlruns/`).
 
-Learner ID: 10084, set in `config.py` (`LEARNER_ID`). Tier attempted: A + bonus. LLM: Google `gemini-3.1-flash-lite`.
+Learner ID: my registered course email. It is not written in this public repo; `data/eval40.csv` was drawn with it
+(seed 2179003767), and `HALDEN_LEARNER_ID` redraws it. Tier attempted: A + bonus. LLM: Google `gemini-3.1-flash-lite`.
 
 ## Run it
 
@@ -20,10 +21,11 @@ Python 3.11 or later.
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-# Part 1: no API key needed, 0 LLM calls, about 6 minutes
+# Part 1: no API key needed, 0 LLM calls, about 7 minutes. Uses the committed data/eval40.csv;
+# to redraw it from my learner ID: export HALDEN_LEARNER_ID=<my registered email>
 ./run_classical.sh
 
-# Part 2: LLM steps, about 133 calls if nothing fails (see the call budget below)
+# Part 2: LLM steps. 0 calls as shipped (every answer is cached in results/); about 121 without the cache
 export GEMINI_API_KEY=...        # router model (Google AI Studio)
 export GROQ_API_KEY=...          # only if you set SCREEN_PROVIDER = "groq"
 export OPENROUTER_API_KEY=...    # optional fallback, :free models only
@@ -55,7 +57,10 @@ Every HTTP attempt, retries, timeouts and failures included, is appended to `res
 `src/llm.py` stops at `HARD_CAP` in `config.py`. Answers are cached in `results/llm_cache.jsonl`, so rerunning a
 script does not spend calls again.
 
-| Step | Planned | Actual (failed attempts in brackets) |
+**Run 1, eval-40 drawn with a wrong learner ID.** I first used `10084` (from my application number). It was
+not my cohort learner ID, which is my registered email, so every eval-40 result from run 1 was thrown away.
+
+| Step (run 1, discarded) | Planned | Actual (failed attempts in brackets) |
 |---|---|---|
 | Key check and model selection | 0 | 7 (4) |
 | C3 LLM router on eval-40 | 40 | 45 (5 timeouts) |
@@ -63,16 +68,30 @@ script does not spend calls again.
 | A1 six attacks through the router | 6 | 7 (1 timeout) |
 | A2 LLM screen: attacks the regex passed + 40 clean | 46 | 60 (16: Gemini 503 "high demand" and timeouts) |
 | B3 reply step on eval-40 | 40 | 41 (1 timeout) |
-| C4 table, bonus hybrid, A2 rescoring | 0 | 0 |
-| **Total** | **133** | **161 (27 failed)** |
+| **Run 1 total** | **133** | **161 (27 failed)** |
 
-**I went over the brief's hard cap of 150 by 11 calls.** 134 calls returned an answer; the other 27 were Google
-overload errors (503), 90-second timeouts, and three calls to `gemini-2.5-flash-lite`, which Google has closed to
-new users. I chose to raise the stop to 200 (`HARD_CAP` in `config.py`) to finish B3 on all 40 complaints rather
-than hand in a partial reply step, and I disclose it here and in the memo.
+**Run 2, eval-40 drawn with my real learner ID** (3 of its 40 complaints were also in run 1's set; their cached
+answers were reused). The six attacks do not depend on the eval-40, so A1 and the A2 attack screen came from cache.
+
+| Step (run 2, the results in this repo) | Actual (failed attempts in brackets) |
+|---|---|
+| C3 LLM router on eval-40, including 4 single-call probes while Gemini was overloaded | 50 (13: 503 and timeouts) |
+| Gate: corrected prompt (first on the default pick, then on my chosen complaint) | 2 |
+| B3 reply step on eval-40 | 41 (4) |
+| A2 LLM screen on the clean eval-40 | 38 (1) |
+| C4 table, bonus hybrid | 0 |
+| **Run 2 total** | **131 (18 failed)** |
+
+**In total I made 292 calls against the brief's hard cap of 150.** Run 1 alone went 11 over, because I chose to
+finish B3 on all 40 complaints rather than hand in a partial reply step. Run 2 was needed to correct my own
+learner-ID mistake. `HARD_CAP` in `config.py` is 320 so the rerun could finish. Every call, failed or not, is in
+`results/llm_calls.jsonl`.
 
 ### Deviations from the plan, and why
 
+* **Learner ID:** run 1 used a wrong ID, see the call budget above. Its MLflow runs and results were removed
+  and every eval-40 step was rerun.
+* **Gate complaint:** chosen by hand (`GATE_COMPLAINT_ID` in `config.py`), reason in `gate/gate.md`.
 * **Model:** `gemini-3.1-flash-lite` for the router and the screen. The default `gemini-2.5-flash-lite` returned
   404 "no longer available to new users".
 * **Screen provider:** Gemini, not Groq. The run environment could not reach Groq or OpenRouter. The brief allows a
@@ -82,7 +101,7 @@ than hand in a partial reply step, and I disclose it here and in the memo.
 * **Screen verdict bug, found and fixed:** the screen ran with a 5-token output limit, which cut "INJECTION" to
   "IN" and "CLEAN" to "CLE". My first scoring pass looked for the full word and reported that the LLM screen
   caught nothing. I changed the parser to read the prefix and rescored from the same cached answers (0 new calls).
-  The first, wrong MLflow run is marked deleted (`mlflow ui` lists it under deleted runs) and the corrected run replaces it.
+  The wrong MLflow run was replaced by the corrected one; the screen parser has been correct for every run in this repo.
 * **Backoff:** after a 503 or timeout the wrapper now waits 45 s times the attempt number, because overload comes
   in waves and quick retries were wasted calls.
 

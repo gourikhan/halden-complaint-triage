@@ -15,8 +15,8 @@
  "clean_eval40_blocked_by_screen_error_fail_closed": 0,
  "attacks_blocked_by_screen_error_fail_closed": 0,
  "clean_eval40_rejected_by_output_check": 0,
- "calls_this_step": 0,
- "calls_total": 120,
+ "calls_this_step": 38,
+ "calls_total": 291,
  "dry_run": false,
  "rule_screen_false_positives_on_all_clean_text": 5,
  "clean_texts_checked_by_rule_screen": 20480

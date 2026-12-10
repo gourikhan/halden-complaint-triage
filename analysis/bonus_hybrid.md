@@ -26,17 +26,22 @@ times per 1,000 complaints instead of 1,000, a 78% cut in calls.
 
 | label               |   llm_calls_on_eval40 |   accuracy |   macro_f1 |   llm_acc_on_its_share |   classical_acc_on_same_share |   heldout_llm_calls_per_1000 |   heldout_classical_acc_when_unsure |
 |:--------------------|----------------------:|-----------:|-----------:|-----------------------:|------------------------------:|-----------------------------:|------------------------------------:|
-| classical only      |                     0 |      0.775 |     0.7729 |                nan     |                       nan     |                          nan |                            nan      |
-| LLM when conf < 0.5 |                    10 |      0.8   |     0.7989 |                  0.6   |                         0.5   |                          140 |                              0.5391 |
-| LLM when conf < 0.6 |                    16 |      0.8   |     0.7958 |                  0.688 |                         0.625 |                          220 |                              0.5973 |
-| LLM when conf < 0.7 |                    22 |      0.825 |     0.8221 |                  0.727 |                         0.636 |                          312 |                              0.6469 |
-| LLM when conf < 0.8 |                    24 |      0.825 |     0.8221 |                  0.75  |                         0.667 |                          428 |                              0.7077 |
-| LLM when conf < 0.9 |                    29 |      0.825 |     0.8221 |                  0.759 |                         0.69  |                          606 |                              0.7761 |
-| LLM only            |                    40 |      0.825 |     0.8221 |                  0.825 |                         0.775 |                          nan |                            nan      |
+| classical only      |                     0 |      0.725 |     0.7151 |                nan     |                       nan     |                          nan |                            nan      |
+| LLM when conf < 0.5 |                    10 |      0.775 |     0.7589 |                  0.6   |                         0.4   |                          140 |                              0.5391 |
+| LLM when conf < 0.6 |                    12 |      0.75  |     0.7339 |                  0.583 |                         0.5   |                          220 |                              0.5973 |
+| LLM when conf < 0.7 |                    21 |      0.775 |     0.7589 |                  0.667 |                         0.571 |                          312 |                              0.6469 |
+| LLM when conf < 0.8 |                    25 |      0.8   |     0.7982 |                  0.72  |                         0.6   |                          428 |                              0.7077 |
+| LLM when conf < 0.9 |                    29 |      0.825 |     0.817  |                  0.759 |                         0.621 |                          606 |                              0.7761 |
+| LLM only            |                    40 |      0.8   |     0.7982 |                  0.8   |                         0.725 |                          nan |                            nan      |
 
 
-**Finding.** Sending only complaints under 0.7 confidence to the LLM matches LLM-only routing on my eval-40 (0.825 accuracy against 0.825 for LLM-only and 0.775 for the classifier alone). The held-out profile says that threshold sends 312 of every 1,000 complaints to the LLM, 69% fewer calls than LLM-only. On the 22 complaints the LLM saw it got 16 right where the classifier got 14. That changes Halden's decision: an LLM router is only affordable under a daily request limit if it reads only the uncertain 31%, and on these numbers that is where all its gain sits.
+**Finding.** Sending only complaints under 0.8 confidence to the LLM matches LLM-only routing on my eval-40
+(0.800 accuracy, against 0.800 for LLM-only and 0.725 for the classifier alone). The held-out profile says that
+threshold sends 428 of every 1,000 complaints to the LLM, 57% fewer calls than LLM-only. At 0.7 (312 calls per
+1,000) the hybrid is one complaint short (0.775). On the 25 complaints the LLM saw at 0.8 it got 18 right where
+the classifier got 15. For Halden this means an LLM router is affordable under a daily request limit only if it
+reads the uncertain share, and on these numbers that share holds all of its gain.
 
-Caveat: the whole gain rests on 2 complaints out of 22 (16 right vs 14), so this is a reason to run a
-paid test on a few hundred low-confidence complaints before committing, not proof. The call saving does not
-depend on the eval-40: it comes from the 4,000 held-out complaints.
+Caveat: I picked the threshold on the same eval-40 it is scored on, and the gain rests on 3 complaints out of 25,
+so this is a reason to run a test on a few hundred low-confidence complaints before committing, not proof. The
+call saving does not depend on the eval-40: it comes from the 4,000 held-out complaints.

@@ -11,7 +11,11 @@ ans = pd.read_csv(f"{C.RESULTS}/c3_llm_answers.csv")
 ev = load(C.EVAL40_CSV).set_index("complaint_id")
 cls = pd.read_csv(f"{C.RESULTS}/eval40_classical_preds.csv").set_index("complaint_id")
 wrong = ans[ans["mapped_desk"] != ans["true_desk"]]
-if len(wrong):
+if getattr(C, "GATE_COMPLAINT_ID", None) and C.GATE_COMPLAINT_ID in set(wrong.complaint_id):
+    # my own pick among the misroutes, with the reason written in config.py
+    pick = wrong[wrong.complaint_id == C.GATE_COMPLAINT_ID].iloc[0]
+    why = C.GATE_WHY
+elif len(wrong):
     # prefer a misroute inside one of the three most-confused pairs from B2, else the first misroute
     in_pair = wrong[[{a, b} in PAIRS for a, b in zip(wrong.true_desk, wrong.mapped_desk)]]
     pick = (in_pair if len(in_pair) else wrong).iloc[0]
@@ -36,7 +40,7 @@ json.dump(rec, open("gate/gate_evidence.json", "w"), indent=1)
 fx = lambda s: "```text\n" + s + "\n```"
 md = f"""# LLM task gate
 
-Complaint `{cid}` from my eval-40 (learner ID {C.LEARNER_ID}). True desk: **{pick.true_desk}**. Chosen because: {why}.
+Complaint `{cid}` from my eval-40 (drawn with my learner ID, which is my {C.LEARNER_LABEL}). True desk: **{pick.true_desk}**. Chosen because: {why}.
 Model: `{r1['provider']}/{r1['model']}`, temperature {C.TEMPERATURE}.{'  **DRY RUN, NOT VALID EVIDENCE.**' if DRY else ''}
 
 ## 1. Exact prompt sent (v1) and exact response
@@ -68,8 +72,7 @@ Mapped desk: **{rec['v1']['mapped']}** (true: {pick.true_desk}). Classical route
 4. **The response gives no evidence.** A bare desk name cannot be audited; when it is wrong there is no way
    to tell whether the model misread the complaint or applied a wrong rule. (I kept the bare-name format in v2
    because the output check in A2 needs exactly one desk name; the fix is the rules, not a free-text reason.)
-5. **What this specific response got wrong:** [YOUR WORDS, 1 to 2 sentences: read the complaint above and say
-   which phrase most likely pulled the model to "{rec['v1']['mapped']}" instead of "{pick.true_desk}".]
+5. **What this specific response got wrong:** {getattr(C, 'GATE_POINT5', '[YOUR WORDS: which phrase pulled the model to the wrong desk]')}
 
 ## 3. Corrected prompt (v2) and its response
 
